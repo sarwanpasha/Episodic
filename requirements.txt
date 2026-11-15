@@ -1,0 +1,6 @@
+numpy>=2.0
+faiss-cpu>=1.12
+hnswlib
+torch
+transformers
+sentence-transformers
